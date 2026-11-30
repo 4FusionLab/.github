@@ -1,18 +1,29 @@
 <p align="center"><img src="https://raw.githubusercontent.com/4FusionLab/.github/main/assets/banner.svg" alt="4FusionLab" width="100%"></p>
 
 <h1 align="center">4FusionLab</h1>
-<p align="center"><strong>Меньше рутины. Больше проектирования.</strong><br>Независимые инструменты для Autodesk Fusion (Fusion 360), которые упрощают CAD-моделирование, выделение геометрии, управление параметрами и повседневные операции.</p>
+<p align="center"><strong>Меньше рутины. Больше проектирования.</strong><br>Магазин сообщества и независимые инструменты для Autodesk Fusion (Fusion 360), которые помогают находить, устанавливать и использовать аддоны.</p>
 
-<p align="center"><a href="README.md">English</a> · <a href="#доступные-аддоны">Аддоны</a> · <a href="#в-разработке">В разработке</a> · <a href="#каталог-цветов-филаментов">Каталог филаментов</a> · <a href="#для-разработчиков">Разработчикам</a></p>
+<p align="center"><a href="README.md">English</a> · <a href="#community-store">Community Store</a> · <a href="#аддоны-4fusionlab">Наши аддоны</a> · <a href="#в-разработке">В разработке</a> · <a href="#каталог-цветов-филаментов">Каталог филаментов</a> · <a href="#для-разработчиков">Разработчикам</a></p>
 
 ---
 
-## Доступные аддоны
+## Community Store
 
-Скачивайте опубликованные версии из репозиториев соответствующих проектов.
+**Наш основной продукт — магазин аддонов сообщества для Autodesk Fusion.** Находите аддоны авторов на GitHub, устанавливайте стабильные версии, выбирайте нужные версии и управляйте установленными аддонами и автозапуском в одной панели Fusion. Авторы могут сделать свои аддоны доступными для поиска, подключив пользователя или организацию GitHub.
+
+[![Последний релиз Community Store](https://img.shields.io/github/v/release/4FusionLab/CommunityStore?label=release)](https://github.com/4FusionLab/CommunityStore/releases/latest)
+
+**[Открыть страницу Community Store](https://4fusionlab.github.io/CommunityStore/)** · **[Скачать](https://github.com/4FusionLab/CommunityStore/releases/latest)** · **[Руководство для авторов](https://github.com/4FusionLab/CommunityStore/blob/main/docs/PUBLISHER_GUIDE.md)** · **[Сообщить об ошибке](https://github.com/4FusionLab/CommunityStore/issues)**
+
+В манифесте заявлена поддержка macOS и Windows. В документации проекта описана проверка версии 1.0.0 в Fusion на macOS; нативная проверка в Fusion на Windows остаётся открытой. Подробнее — в [инструкции по установке и совместимости](https://github.com/4FusionLab/CommunityStore#installation).
+
+## Аддоны 4FusionLab
+
+Наши собственные аддоны — отдельные проекты. Их опубликованные версии доступны в соответствующих репозиториях; Community Store также может находить подходящие релизы на GitHub.
 
 | Проект | Назначение | Статус | Действие |
 | --- | --- | --- | --- |
+| **[ExporTo](https://github.com/4FusionLab/ExporTo)** | Экспорт моделей и эскизов в файлы или открытие в установленных приложениях из Fusion. | Stable | [![Последний релиз ExporTo](https://img.shields.io/github/v/release/4FusionLab/ExporTo?label=release)](https://github.com/4FusionLab/ExporTo/releases/latest) |
 | **[Paramood](https://github.com/4FusionLab/Paramood)** — хранитель меры | Управление пользовательскими и модельными параметрами, формулы с IntelliSense и переключение сохранённых вариантов модели в одной панели. | Stable | [![Paramood latest release](https://img.shields.io/github/v/release/4FusionLab/Paramood?label=release)](https://github.com/4FusionLab/Paramood/releases/latest) |
 | **[Perfora](https://github.com/4FusionLab/Perfora)** — богиня отверстий | Параметрическая перфорация, вентиляционные решётки, органические узоры и диаграммы Вороного. | Stable | [![Perfora latest release](https://img.shields.io/github/v/release/4FusionLab/Perfora?label=release)](https://github.com/4FusionLab/Perfora/releases/latest) |
 | **[Selectra](https://github.com/4FusionLab/Selectra)** — богиня выбора | Выделение похожих граней и рёбер, поиск замкнутых контуров без лишних кликов. | Stable | [![Selectra latest release](https://img.shields.io/github/v/release/4FusionLab/Selectra?label=release)](https://github.com/4FusionLab/Selectra/releases/latest) |
